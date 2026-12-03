@@ -128,37 +128,44 @@ body::before {
   </div>
 
   <!-- Pikachu卡片 -->
-<div class="card" onclick="location.href='/pikachu.html'">
-  <div class="tag-title">PIKACHU</div>
-  <div class="main-title">Pikachu</div>
-  <div class="desc">Web漏洞入门靶场，SQL注入、XSS、文件上传等</div>
-  <div class="count">{{ site.tags.Pikachu.size }} 篇 </div>
-</div>
+  <div class="card" onclick="location.href='/pikachu.html'">
+    <div class="tag-title">PIKACHU</div>
+    <div class="main-title">Pikachu</div>
+    <div class="desc">Web漏洞入门靶场，SQL注入、XSS、文件上传等</div>
+    <div class="count">{{ site.tags.Pikachu.size }} 篇 </div>
+  </div>
+
+  <!-- 红日卡片 -->
+  <div class="card" onclick="location.href='/hongri.html'">
+    <div class="tag-title">VULNSTACK 红日</div>
+    <div class="main-title">红日</div>
+    <div class="desc">内网渗透靶场，Web 打点、权限提升、信息收集、横向移动到域控</div>
+    <div class="count">{{ site.tags.红日.size }} 篇 </div>
+  </div>
 
   <!-- SQLi-Labs卡片 -->
-<div class="card" onclick="location.href='/sqli.html'">
-  <div class="tag-title">SQLI-LABS</div>
-  <div class="main-title">SQLi-Labs</div>
-  <div class="desc">SQL注入专项入门靶场，覆盖联合注入、盲注、宽字节、二次注入等</div>
-  <div class="count">{{ site.tags.SQLi.size }} 篇 </div>
-</div>
+  <div class="card" onclick="location.href='/sqli.html'">
+    <div class="tag-title">SQLI-LABS</div>
+    <div class="main-title">SQLi-Labs</div>
+    <div class="desc">SQL注入专项入门靶场，覆盖联合注入、盲注、宽字节、二次注入等</div>
+    <div class="count">{{ site.tags.SQLi.size }} 篇 </div>
+  </div>
 
-  <!-- Upload‑Labs卡片 -->
-<div class="card" onclick="location.href='/upload‑labs.html'">
-  <div class="tag-title">UPLOAD‑LABS</div>
-  <div class="main-title">Upload‑Labs</div>
-  <div class="desc">文件上传漏洞专项靶场，JS过滤、MIME绕过、00截断、图片马、条件竞争</div>
-  <div class="count">{{ site.tags.upload.size }} 篇 </div>
-</div>
-  
+  <!-- Upload-Labs卡片 -->
+  <div class="card" onclick="location.href='/upload-labs.html'">
+    <div class="tag-title">UPLOAD-LABS</div>
+    <div class="main-title">Upload-Labs</div>
+    <div class="desc">文件上传漏洞专项靶场，JS过滤、MIME绕过、00截断、图片马、条件竞争</div>
+    <div class="count">{{ site.tags.upload.size }} 篇 </div>
+  </div>
+
   <!-- 学习框架卡片 -->
   <div class="card" onclick="location.href='/weifangfalun.html'">
     <div class="tag-title">学习框架</div>
     <div class="main-title">微方法论</div>
     <div class="desc">信息安全学习思路、解题框架、复盘笔记</div>
- <div class="count">{{ site.tags.micro.size }} 篇</div>
+    <div class="count">{{ site.tags.micro.size }} 篇</div>
   </div>
-
 </div>
 </body>
 </html>
